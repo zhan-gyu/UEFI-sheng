@@ -10,7 +10,7 @@
 //     blur + translucent smoked-charcoal glass tint + luminous silver-white
 //     selection border & soft white outer halo).
 //   - Top creator IP header bar: circular avatar (SharkyBootMenuBrand.h) +
-//     brand name ("幻梦OuO") on top-left; live RTC HH:MM clock + minimalist
+//     brand name ("云拓勇") on top-left; live RTC HH:MM clock + minimalist
 //     vector status icons on top-right.
 //   - Center title with flanking 4-point star sparkles and tapered silver lines,
 //     plus floating live RAM / Storage / SM8550 hardware telemetry line.
@@ -2183,7 +2183,7 @@ SharkyInitMenuSpec (SHARKY_MENU_SPEC *Spec, sharky_u32 LangEn)
   Spec->LangEn = LangEn ? 1u : 0u;
   Spec->KeyboardReady = 0u;
   Spec->ItemCount = 0u;
-  SharkyCopyUtf8 (Spec->BrandName, sizeof (Spec->BrandName), "幻梦OuO");
+  SharkyCopyUtf8 (Spec->BrandName, sizeof (Spec->BrandName), "云拓勇");
   Spec->ClockText[0] = '\0';
   if (Spec->LangEn) {
     SharkyCopyUtf8 (Spec->Title, sizeof (Spec->Title), "Select Operating System");
@@ -2288,7 +2288,7 @@ SharkyComputeLayoutRich (
   Out->ScaleNum = ScaleNum;
   Out->ScaleDen = ScaleDen;
 
-  /* 1. Top Header Bar (Avatar + 幻梦OuO on top-left; Clock + icons on top-right) */
+  /* 1. Top Header Bar (Avatar + 云拓勇 on top-left; Clock + icons on top-right) */
   sharky_i32 MarginX  = SharkyScaleI32 (96, ScaleNum, ScaleDen);
   sharky_i32 TopBarY  = SharkyScaleI32 (68, ScaleNum, ScaleDen);
   sharky_i32 AvatarSz = SharkyScaleI32 (92, ScaleNum, ScaleDen);
@@ -2848,7 +2848,7 @@ SharkyMenuUpdateHairline (
   SharkyMenuUpdateCountdown (Fb, L, ProgressPermille, NULL, SHARKY_COL_STATUS_TX, OutDirtyRect);
 }
 
-/* Full-screen render of the starry-night frosted-glass 幻梦OuO boot menu. */
+/* Full-screen render of the starry-night frosted-glass 云拓勇 boot menu. */
 static inline void
 SharkyMenuRenderRich (
   const SHARKY_FB        *Fb,
@@ -2871,7 +2871,7 @@ SharkyMenuRenderRich (
   /* 1. Render full-screen starry-night alpine mountain lake wallpaper */
   SharkyFillBgRect (Fb, 0, 0, (sharky_i32)Fb->Width, (sharky_i32)Fb->Height);
 
-  /* 2. Top Header Bar: top-left Avatar + "幻梦OuO", top-right Clock + divider + minimalist icons */
+  /* 2. Top Header Bar: top-left Avatar + "云拓勇", top-right Clock + divider + minimalist icons */
   {
     sharky_i32 TopCy = L->AvatarRect.Y + L->AvatarRect.H / 2;
     SharkyDrawBrandAvatar (Fb, L->AvatarRect.X, L->AvatarRect.Y, L->AvatarRect.W, L->ScaleNum, L->ScaleDen);
